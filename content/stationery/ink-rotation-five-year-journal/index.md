@@ -14,7 +14,7 @@ This year I finally found a system that is actually eating into the backlog, and
 
 ## The system: one journal, many pens
 
-Every night I journal in my **Hobonichi Five Year** techo — one page, one day, a single line of space per date. It is the perfect vehicle for ink rotation because each entry is small, forgiving, and permanent. Nobody grades it. The page just needs to be filled.
+Every night I journal in my **Hobonichi Five Year** techo: one page, one day, a single line of space per date. It is the perfect vehicle for ink rotation because each entry is small, forgiving, and permanent. Nobody grades it. The page just needs to be filled.
 
 The rule is equally simple: each night, a different pen from a rotating lineup. No repeats until every pen in the current lineup has had its turn. With eleven pens in the rotation, a full cycle takes just under a fortnight. My current lineup, in no particular order:
 
@@ -36,9 +36,9 @@ When the cycle completes, a pen gets cleaned and refilled from whichever bottle 
 
 The Hobonichi's Tomoe River-style paper is the other half of the equation. This is paper that loves fountain pen ink: fine nibs stay crisp, wet writers barely feather, and shading inks do their best work here. A mediocre ink becomes interesting on this paper, and a great ink becomes the reason you look forward to bedtime.
 
-Feeding the rotation right now are six bottles: **Diamine Midnight**, **Diamine Writer's Blood**, **Sheaffer Skrip Black**, and three from Pilot's Iroshizuku range — **Kon-Peki**, **Syo-Ro** and **Kiri-same**. Eleven pens sharing six bottles means some colours do double duty, which suits me fine: the point is emptying bottles, not achieving one-ink-per-pen purity.
+Feeding the rotation right now are six bottles: **Diamine Midnight**, **Diamine Writer's Blood**, **Sheaffer Skrip Black**, and three from Pilot's Iroshizuku range: **Kon-Peki**, **Syo-Ro** and **Kiri-same**. Eleven pens sharing six bottles means some colours do double duty, which suits me fine: the point is emptying bottles, not achieving one-ink-per-pen purity.
 
-There is also something fitting about the combination. A five-year journal is a long commitment, and rotating inks through it means each line carries a colour from a specific stretch of weeks. Flip back and the hue shifts — the bright blue stretch of **Kon-Peki** gives way to the deeper green of **Syo-Ro**, and I remember exactly which fortnight that was.
+There is also something fitting about the combination. A five-year journal is a long commitment, and rotating inks through it means each line carries a colour from a specific stretch of weeks. Flip back and the hue shifts: the bright blue stretch of **Kon-Peki** gives way to the deeper green of **Syo-Ro**, and I remember exactly which fortnight that was.
 
 ## The honest parts
 
@@ -51,4 +51,4 @@ Not everything has gone smoothly, and I would be lying if I said the system fixe
 
 ## Verdict
 
-A rotating pen lineup paired with a one-line-per-day journal is the best ink-reduction scheme I have tried, and unlike spreadsheets and discipline, it has actually lasted. The shelf is smaller than it was, the journal is filling, and every page is a small reminder of which pen and colour owned that day. If your ink collection has become decoration, give this a go — the queue does the deciding for you.
+A rotating pen lineup paired with a one-line-per-day journal is the best ink-reduction scheme I have tried, and unlike spreadsheets and discipline, it has actually lasted. The shelf is smaller than it was, the journal is filling, and every page is a small reminder of which pen and colour owned that day. If your ink collection has become decoration, give this a go: the queue does the deciding for you.
