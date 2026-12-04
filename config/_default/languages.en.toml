@@ -19,4 +19,6 @@ title = "The Stationery Gamer"
   links = [
     {mastodon = "https://mastodon.social/@stationerygamer"},
     {instagram = "https://www.instagram.com/stationerygamer/"},
+    {bluesky = "https://bsky.app/profile/stationerygamer.com"},
+    {youtube = "https://www.youtube.com/@stationerygamer"},
   ]
